@@ -1,0 +1,25 @@
+ENDPOINTS API LOGIN
+
+1. REGISTRO
+URL: http://localhost/login_api/registro.php
+Método: POST
+Parámetros:
+- usuario
+- password
+
+Respuesta:
+- Usuario registrado correctamente
+- Error al registrar usuario
+
+-----------------------------------
+
+2. LOGIN
+URL: http://localhost/login_api/login.php
+Método: POST
+Parámetros:
+- usuario
+- password
+
+Respuesta:
+- Autenticación satisfactoria
+- Error en la autenticación
